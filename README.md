@@ -1,1 +1,1 @@
-# stellix-clone-demo
+Hello from Vostro Media.
